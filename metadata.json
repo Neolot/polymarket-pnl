@@ -1,0 +1,10 @@
+{
+  "name": "Polymarket P&L",
+  "description": "Shows your Polymarket Profit & Loss in the GNOME top panel. Configure your wallet address in the extension settings.",
+  "uuid": "polymarket-pnl@neolot.github.com",
+  "version": 1,
+  "version-name": "1.0",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/Neolot/polymarket-pnl",
+  "settings-schema": "org.gnome.shell.extensions.polymarket-pnl"
+}

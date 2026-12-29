@@ -1,0 +1,23 @@
+.polymarket-pnl-icon {
+    icon-size: 16px;
+    margin-right: 4px;
+}
+
+.polymarket-pnl-status {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.polymarket-pnl-row {
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.polymarket-pnl-positive {
+    color: #2ec27e;
+}
+
+.polymarket-pnl-negative,
+.polymarket-pnl-error {
+    color: #f66151;
+}

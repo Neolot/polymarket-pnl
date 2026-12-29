@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.polymarket-pnl"
+          path="/org/gnome/shell/extensions/polymarket-pnl/">
+
+    <key name="wallet-address" type="s">
+      <default>""</default>
+      <summary>Polymarket Wallet Address</summary>
+      <description>Your Polymarket proxy wallet address (0x...)</description>
+    </key>
+
+    <key name="refresh-interval" type="i">
+      <default>60</default>
+      <range min="10" max="3600"/>
+      <summary>Refresh Interval (seconds)</summary>
+      <description>How often to refresh P&amp;L data from the Polymarket API</description>
+    </key>
+
+    <key name="panel-mode" type="s">
+      <default>"total"</default>
+      <choices>
+        <choice value="total"/>
+        <choice value="1d"/>
+        <choice value="1w"/>
+        <choice value="1m"/>
+        <choice value="1y"/>
+        <choice value="portfolio"/>
+      </choices>
+      <summary>Panel Display Mode</summary>
+      <description>What to display in the top panel: total P&amp;L, 1D/1W/1M/1Y period change, or portfolio value</description>
+    </key>
+
+  </schema>
+</schemalist>

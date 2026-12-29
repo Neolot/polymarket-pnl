@@ -1,0 +1,17 @@
+# Compiled GSettings schema (generated on install / pack)
+schemas/gschemas.compiled
+
+# Packaged extension archives
+*.zip
+*.shell-extension.zip
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
